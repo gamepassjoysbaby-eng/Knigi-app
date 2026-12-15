@@ -41,6 +41,7 @@ jobs:
         run: |
           mkdir -p ~/.buildozer/android/platform/android-sdk
           yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --sdk_root=$HOME/.buildozer/android/platform/android-sdk "build-tools;34.0.0" "platform-tools" "platforms;android-33"
+          cp -r $ANDROID_SDK_ROOT/cmdline-tools/latest ~/.buildozer/android/platform/android-sdk/tools
 
       - name: Build APK with Buildozer
         run: |
